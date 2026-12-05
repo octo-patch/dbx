@@ -1,13 +1,13 @@
 {
   "repository": "t8y2/dbx",
-  "generatedAt": "2026-12-05T00:19:44.612Z",
-  "stars": 32438,
+  "generatedAt": "2026-12-05T23:33:45.690Z",
+  "stars": 32485,
   "contributors": [
     {
       "login": "t8y2",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
       "profileUrl": "https://github.com/t8y2",
-      "commits": 4234,
+      "commits": 4237,
       "mergedPullRequests": 35,
       "firstContributionAt": "2026-04-30T08:14:51Z",
       "latestContributionAt": "2026-10-04T17:13:55Z"
@@ -43,10 +43,10 @@
       "login": "ThugKd",
       "avatarUrl": "https://avatars.githubusercontent.com/u/19286886?v=4",
       "profileUrl": "https://github.com/ThugKd",
-      "commits": 251,
-      "mergedPullRequests": 251,
+      "commits": 254,
+      "mergedPullRequests": 254,
       "firstContributionAt": "2026-11-04T08:16:38Z",
-      "latestContributionAt": "2026-12-04T18:33:52Z"
+      "latestContributionAt": "2026-12-05T15:14:05Z"
     },
     {
       "login": "Abeautifulsnow",
@@ -409,6 +409,15 @@
       "latestContributionAt": "2026-05-20T08:10:15Z"
     },
     {
+      "login": "lcq928",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30230002?v=4",
+      "profileUrl": "https://github.com/lcq928",
+      "commits": 17,
+      "mergedPullRequests": 18,
+      "firstContributionAt": "2026-10-22T07:15:39Z",
+      "latestContributionAt": "2026-12-05T17:51:12Z"
+    },
+    {
       "login": "x-labb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/154824493?v=4",
       "profileUrl": "https://github.com/x-labb",
@@ -416,15 +425,6 @@
       "mergedPullRequests": 17,
       "firstContributionAt": "2026-11-09T18:46:24Z",
       "latestContributionAt": "2026-12-04T19:02:18Z"
-    },
-    {
-      "login": "lcq928",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30230002?v=4",
-      "profileUrl": "https://github.com/lcq928",
-      "commits": 16,
-      "mergedPullRequests": 17,
-      "firstContributionAt": "2026-10-22T07:15:39Z",
-      "latestContributionAt": "2026-12-03T01:50:05Z"
     },
     {
       "login": "linjianlin",
@@ -1453,9 +1453,9 @@
       "latestContributionAt": "2026-12-04T05:37:44Z"
     },
     {
-      "login": "og-orca",
+      "login": "o-gojayev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/301901286?v=4",
-      "profileUrl": "https://github.com/og-orca",
+      "profileUrl": "https://github.com/o-gojayev",
       "commits": 3,
       "mergedPullRequests": 3,
       "firstContributionAt": "2026-12-03T03:23:36Z",
@@ -3568,6 +3568,15 @@
       "latestContributionAt": "2026-09-05T06:03:58Z"
     },
     {
+      "login": "rilcydev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59143360?v=4",
+      "profileUrl": "https://github.com/rilcydev",
+      "commits": 1,
+      "mergedPullRequests": 1,
+      "firstContributionAt": "2026-12-05T15:14:19Z",
+      "latestContributionAt": "2026-12-05T17:51:06Z"
+    },
+    {
       "login": "Rson9",
       "avatarUrl": "https://avatars.githubusercontent.com/u/118523711?v=4",
       "profileUrl": "https://github.com/Rson9",
@@ -3836,15 +3845,6 @@
       "mergedPullRequests": 1,
       "firstContributionAt": "2026-09-03T08:35:45Z",
       "latestContributionAt": "2026-09-03T13:07:37Z"
-    },
-    {
-      "login": "weekhy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/220583344?v=4",
-      "profileUrl": "https://github.com/weekhy",
-      "commits": 1,
-      "mergedPullRequests": 1,
-      "firstContributionAt": "2026-10-03T06:32:09Z",
-      "latestContributionAt": "2026-10-03T16:04:49Z"
     },
     {
       "login": "wfion",
@@ -4178,6 +4178,15 @@
       "mergedPullRequests": 1,
       "firstContributionAt": "2026-12-04T01:48:02Z",
       "latestContributionAt": "2026-12-04T06:42:42Z"
+    },
+    {
+      "login": "weekhy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/220583344?v=4",
+      "profileUrl": "https://github.com/weekhy",
+      "commits": 0,
+      "mergedPullRequests": 1,
+      "firstContributionAt": "2026-10-03T06:32:09Z",
+      "latestContributionAt": "2026-10-03T16:04:49Z"
     },
     {
       "login": "wojiukankan",
