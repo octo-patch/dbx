@@ -1,25 +1,25 @@
 {
   "repository": "t8y2/dbx",
-  "generatedAt": "2026-12-16T08:13:20.873Z",
-  "stars": 33485,
+  "generatedAt": "2026-12-16T23:37:47.529Z",
+  "stars": 33567,
   "contributors": [
     {
       "login": "t8y2",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
       "profileUrl": "https://github.com/t8y2",
-      "commits": 4269,
-      "mergedPullRequests": 37,
+      "commits": 4272,
+      "mergedPullRequests": 39,
       "firstContributionAt": "2026-04-30T08:14:51Z",
-      "latestContributionAt": "2026-12-15T16:48:56Z"
+      "latestContributionAt": "2026-12-16T10:53:25Z"
     },
     {
       "login": "zipg",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4047349?v=4",
       "profileUrl": "https://github.com/zipg",
-      "commits": 1279,
-      "mergedPullRequests": 1273,
+      "commits": 1280,
+      "mergedPullRequests": 1274,
       "firstContributionAt": "2026-06-22T06:10:59Z",
-      "latestContributionAt": "2026-12-15T16:03:34Z"
+      "latestContributionAt": "2026-12-16T09:15:16Z"
     },
     {
       "login": "eryajf",
