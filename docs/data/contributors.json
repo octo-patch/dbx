@@ -1,25 +1,25 @@
 {
   "repository": "t8y2/dbx",
-  "generatedAt": "2026-12-15T13:32:05.595Z",
-  "stars": 33356,
+  "generatedAt": "2026-12-16T08:13:20.873Z",
+  "stars": 33485,
   "contributors": [
     {
       "login": "t8y2",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
       "profileUrl": "https://github.com/t8y2",
-      "commits": 4264,
-      "mergedPullRequests": 36,
+      "commits": 4269,
+      "mergedPullRequests": 37,
       "firstContributionAt": "2026-04-30T08:14:51Z",
-      "latestContributionAt": "2026-12-14T13:48:54Z"
+      "latestContributionAt": "2026-12-15T16:48:56Z"
     },
     {
       "login": "zipg",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4047349?v=4",
       "profileUrl": "https://github.com/zipg",
-      "commits": 1276,
-      "mergedPullRequests": 1270,
+      "commits": 1279,
+      "mergedPullRequests": 1273,
       "firstContributionAt": "2026-06-22T06:10:59Z",
-      "latestContributionAt": "2026-12-15T10:25:29Z"
+      "latestContributionAt": "2026-12-15T16:03:34Z"
     },
     {
       "login": "eryajf",
@@ -34,10 +34,10 @@
       "login": "ThugKd",
       "avatarUrl": "https://avatars.githubusercontent.com/u/19286886?v=4",
       "profileUrl": "https://github.com/ThugKd",
-      "commits": 278,
-      "mergedPullRequests": 278,
+      "commits": 279,
+      "mergedPullRequests": 279,
       "firstContributionAt": "2026-11-04T08:16:38Z",
-      "latestContributionAt": "2026-12-08T06:35:30Z"
+      "latestContributionAt": "2026-12-15T18:04:34Z"
     },
     {
       "login": "lxk955",
@@ -88,10 +88,10 @@
       "login": "thailoc-dev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/113083148?v=4",
       "profileUrl": "https://github.com/thailoc-dev",
-      "commits": 121,
-      "mergedPullRequests": 122,
+      "commits": 122,
+      "mergedPullRequests": 123,
       "firstContributionAt": "2026-09-10T02:47:44Z",
-      "latestContributionAt": "2026-12-07T16:17:38Z"
+      "latestContributionAt": "2026-12-15T18:03:44Z"
     },
     {
       "login": "onenewcode",
